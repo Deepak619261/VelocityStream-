@@ -1,0 +1,6 @@
+@EventPlayground.Producer_HostAddress = http://localhost:5225
+
+GET {{EventPlayground.Producer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
